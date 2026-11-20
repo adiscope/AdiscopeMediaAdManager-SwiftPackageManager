@@ -12,7 +12,7 @@ let package = Package(
             targets: ["AdiscopeMediaAdManagerTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.2.0"),
+        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
     ],
     targets: [
         .target(
@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaAdManager",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.4.0/AdiscopeMediaAdManager.zip",
-            checksum: "d54eca3d15f2d6eda4e84ba82173bf3ab12906a038fcc32648270d3bb01f4da3"
+            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.6.0/AdiscopeMediaAdManager.zip",
+            checksum: "f4415cf40829de2ea223fcbf2f9c6a7d175c60309e446ab5e0f0ac6340563ae9"
         ),
     ]
 )
